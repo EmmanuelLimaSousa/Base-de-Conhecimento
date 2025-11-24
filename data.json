@@ -1,0 +1,44 @@
+[
+{
+    "nome":"Manuteção preventiva do notebok Avel",
+    "descrição":"Parte de que nem todo técnico sabe fazer",
+    "ano":"até 90 dias",
+    "link":"https://www.youtube.com/shorts/4UUWah5iaVo",
+    "tags": ["hardware", "reparo", "notebook", "placa-mãe", "eletrônica"]
+},
+{
+    "nome":"Manutenção preventiva em pc gamer",
+    "descrição":"Cheio de detalhe e nem todo técnico sabe fazer",
+    "ano":"até 90 dias",
+    "link":"https://www.youtube.com/shorts/5nZcqHLLUeo",
+    "tags": ["hardware", "manutenção", "pc gamer", "limpeza", "desempenho"]
+},
+{
+    "nome":"Reparo de placa do notebook Lenovo",
+    "descrição":"Substituição de componentes danificados, fazendo com que seu computador não ligue",
+    "ano":"até 90 dias",
+    "link":"https://www.youtube.com/shorts/LRfOh8OkpHc",
+    "tags": ["hardware", "reparo", "notebook", "tela", "display"]
+},
+{
+    "nome":"Reparo do conector notebook Lenovo",
+    "descrição":"Deixando seu computador funcional",
+    "ano":"até 90 dias",
+    "link":"https://www.youtube.com/shorts/bbyrDEvKeBg",
+    "tags": ["hardware", "upgrade", "desempenho", "ram", "ssd", "notebook", "pc"]
+},
+{
+    "nome":"Reparo em dobradiças notebook Dell",
+    "descrição":"Troca e fixação das bases do seu notebook.",
+    "ano":"até 90 dias",
+    "link":"https://www.youtube.com/shorts/sGomqIh4gZA",
+    "tags": ["software", "segurança", "vírus", "windows", "limpeza", "malware"]
+},
+{
+    "nome":"Troca de teclado",
+    "descrição":"Fazemos a troca do seu teclado no mesmo dia",
+    "ano":"até 90 dias",
+    "link":"https://www.youtube.com/shorts/I3hcIbzOMVY",
+    "tags": ["hardware", "montagem", "pc gamer", "personalizado", "custom"]
+}
+]
